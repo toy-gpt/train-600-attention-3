@@ -1,0 +1,68 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+
+cff-version: "1.2.0"
+type: software
+
+title: "Toy GPT: Attention-Based Next-Token Model trained on Analytics Corpus"
+version: "0.1.0"
+date-released: "2026-04-02"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/toy-gpt/train-600-attention-3"
+url: "https://toy-gpt.github.io/train-600-attention-3/"
+license: MIT
+
+abstract: >
+  A minimal, inspectable next-token prediction model using a single-head
+  self-attention mechanism trained on a technical analytics micro-lessons
+  corpus. Introduces dynamic context weighting: rather than treating all
+  context tokens equally (as in the embeddings model), attention learns
+  which prior tokens matter most for each prediction. Implements scaled
+  dot-product attention from scratch in pure Python without deep learning
+  frameworks. Part of the Toy GPT educational series; the final step in
+  the progression from unigram frequency tables to attention-based
+  neural language models.
+
+keywords:
+  # model and architecture
+  - language-model
+  - next-token-prediction
+  - attention-mechanism
+  - self-attention
+  - scaled-dot-product-attention
+  - token-embeddings
+  - transformer
+  - toy-model
+
+  # corpus
+  - analytics-corpus
+  - domain-corpus
+  - technical-micro-lessons
+
+  # education
+  - education
+  - teaching
+  - computer-science-education
+  - machine-learning-education
+  - natural-language-processing
+  - post-secondary
+  - attention-is-all-you-need
+
+  # practices and tools
+  - python
+  - git
+  - github
+  - uv
+  - ruff
+  - zensical
+  - reproducible-workflows
+  - pre-trained-artifacts
+
+message: "If using this work, please cite it as described in this file."
