@@ -20,7 +20,7 @@
     "num_chars": 1600,
     "num_lines": 48,
     "path": "corpus\\004_analytics.txt",
-    "sha256": "3a52e008554dcface7298a97ce8e4ce484a3b0ac9adf410506d7afb6801e3025"
+    "sha256": "ae3f4faf0dab734a5b3f27d710cd2353dff216c424151952b57bb6353a083f3d"
   },
   "model_kind": "attention",
   "notes": [
